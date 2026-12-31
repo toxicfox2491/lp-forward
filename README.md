@@ -1,6 +1,7 @@
 # GIVE ME MY RENDERER | lp-forward
 
 <img width="1532" height="620" alt="17466" src="https://github.com/user-attachments/assets/4dfdf0e6-d0af-409f-9795-8d0957c7264d" />
+everyday I stray this game further away from god <img width="349" height="161" alt="image" src="https://github.com/user-attachments/assets/95909cf8-2cd0-4765-8644-96c71777b66a" />
 
 
 # description
